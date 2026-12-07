@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop & Explore | The Local List</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#f7f5ef; color:#343d32; font-family:'DM Sans',sans-serif; line-height:1.7; }
+h1,h2,h3 { font-family:'Playfair Display',serif; font-weight:500; }
+a { color:inherit; text-decoration:none; }
+header { background:#f7f5ef; padding:20px 7%; border-bottom:1px solid #e5e2d9; position:sticky; top:0; z-index:10; }
+nav { display:flex; justify-content:space-between; align-items:center; }
+.logo { font-weight:700; letter-spacing:2px; font-size:19px; }
+.logo span,h1 span,h2 span { color:#9b9e80; }
+nav ul { display:flex; gap:25px; list-style:none; }
+nav a { font-size:12px; }
+nav a:hover { color:#929a7b; }
+.hero { background:linear-gradient(rgba(35,45,35,.5),rgba(35,45,35,.5)),url("shophburg.jpg") center/cover; color:white; padding:110px 10%; }
+.eyebrow { font-size:11px; letter-spacing:3px; color:#a0a58b; font-weight:700; }
+.hero h1 { font-size:65px; margin:15px 0; line-height:1.2; }
+.hero h1 span { color:#c4c8ad; }
+.hero p { max-width:500px; }
+.section { padding:75px 8%; max-width:1300px; margin:auto; }
+.section h2 { font-size:42px; margin:10px 0; }
+.section-intro { color:#73776b; font-size:14px; max-width:600px; margin-bottom:35px; }
+.spots { display:grid; grid-template-columns:repeat(3,1fr); gap:25px; }
+.card { background:#eeece3; }
+.card img { width:100%; height:230px; object-fit:cover; }
+.info { padding:23px; }
+.info span { color:#8b927d; font-size:10px; letter-spacing:2px; }
+.info h3 { font-size:22px; margin:8px 0; }
+.info p { font-size:13px; color:#73776b; }
+.gems { background:#e8e9df; padding:75px 8%; }
+.gem-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:25px; max-width:1150px; margin:auto; }
+.gem { padding:28px; background:#f7f5ef; }
+.gem h3 { font-size:22px; margin-bottom:10px; }
+.gem p { color:#73776b; font-size:13px; }
+footer { background:#343e33; color:white; text-align:center; padding:45px 20px; }
+footer p { color:#d0d2c7; font-size:12px; margin-top:10px; }
+@media(max-width:800px) { .spots,.gem-grid { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:600px) { nav { flex-direction:column; gap:15px; } nav ul { gap:12px; flex-wrap:wrap; justify-content:center; } .spots,.gem-grid { grid-template-columns:1fr; } .hero h1 { font-size:48px; } }
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="iindex.html" class="logo">THE LOCAL LIST<span>.</span></a>
+<ul>
+<li><a href="iindex.html">HOME</a></li>
+<li><a href="coffee.html">COFFEE</a></li>
+<li><a href="food.html">FOOD</a></li>
+<li><a href="explore.html">EXPLORE</a></li>
+<li><a href="about.html">ABOUT</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<p class="eyebrow">GET OUT THERE</p>
+<h1>Shop & Explore<span>.</span></h1>
+<p>Skip the big stores, find something unique, and make a day of exploring Harrisonburg.</p>
+</section>
+
+<section class="section" id="shop">
+<p class="eyebrow">SHOP SMALL / FIND SOMETHING UNIQUE</p>
+<h2>Shop Local</h2>
+<p class="section-intro">Explore Harrisonburg's local shops for gifts, clothes, books, and things you didn't know you needed.</p>
+
+<div class="spots">
+<article class="card">
+<img src="agorashop.jpg" alt="Boutique shop">
+<div class="info">
+<span>SHOPPING / GIFTS</span>
+<h3>Shops at Agora</h3>
+</div>
+</article>
+
+<article class="card">
+<img src="theladyjane.jpeg" alt="Home goods shop">
+<div class="info">
+<span>GIFTS / HOME</span>
+<h3>The Lady Jane</h3>
+</div>
+</article>
+
+<article class="card">
+<img src="pbook.avif" alt="Bookstore">
+<div class="info">
+<span>BOOKS / LOCAL</span>
+<h3>Parentheses Books</h3>
+</div>
+</article>
+</div>
+</section>
+
+<section class="section" id="things">
+<p class="eyebrow">MAKE SOME PLANS</p>
+<h2>Things to Do</h2>
+<p class="section-intro">Sometimes the best plans are the ones you didn't plan. Explore, get outside, or spend time with friends.</p>
+
+<div class="spots">
+<article class="card">
+<img src="ajmu.jpg" alt="Nature trail">
+<div class="info">
+<span>OUTDOORS / NATURE</span>
+<h3>Edith J. Carrier Arboretum</h3>
+<p>Walking trails, gardens, and a peaceful place to enjoy the outdoors.</p>
+</div>
+</article>
+
+<article class="card">
+<img src="dthburg.jpg" alt="Downtown street">
+<div class="info">
+<span>EXPLORE / SHOPPING</span>
+<h3>Downtown Harrisonburg</h3>
+<p>Walk around, explore local shops, grab food, and check out the murals.</p>
+</div>
+</article>
+
+<article class="card">
+<img src="dmhburg.jpeg" alt="Fun outdoor activity">
+<div class="info">
+<span>ACTIVITIES / FUN</span>
+<h3>Explore More Discovery Museum</h3>
+<p>An interactive museum with activities and exhibits to explore.</p>
+</div>
+</article>
+</div>
+</section>
+
+<footer>
+<strong>THE LOCAL LIST.</strong>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Local List | Harrisonburg</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f5ef;
+    color: #343d32;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background: #f7f5ef;
+    padding: 20px 7%;
+    border-bottom: 1px solid #e5e2d9;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 19px;
+}
+
+.logo span, h1 span, h2 span {
+    color: #9b9e80;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 12px;
+}
+
+nav a:hover {
+    color: #929a7b;
+}
+
+.hero {
+    min-height: 620px;
+    background:
+    linear-gradient(rgba(35,45,35,.5), rgba(35,45,35,.5)),
+    url("harrisonburgiindex.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #a0a58b;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 85px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #c4c8ad;
+}
+
+.hero p {
+    max-width: 490px;
+    margin-bottom: 30px;
+    color: #eeeae2;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #e6e4d5;
+    color: #343d32;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: #c5c9b2;
+    transform: translateY(-3px);
+}
+
+.intro {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    padding: 90px 20px 55px;
+}
+
+.intro h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.intro p {
+    color: #73776b;
+    font-size: 14px;
+}
+
+.categories {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5% 100px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #eeece3;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.card-content p {
+    font-size: 13px;
+    color: #73776b;
+}
+
+.card-content span {
+    color: #8b927d;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.featured {
+    background: #e8e9df;
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.featured p {
+    color: #73776b;
+    font-size: 14px;
+}
+
+.featured .button {
+    margin-top: 25px;
+    background: #394638;
+    color: white;
+}
+
+footer {
+    background: #343e33;
+    color: white;
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #d0d2c7;
+    margin-top: 10px;
+}
+
+.footer-logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 22px;
+}
+
+@media(max-width: 850px) {
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 8%;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h2 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <a href="iindex.html" class="logo">THE LOCAL LIST<span>.</span></a>
+    <ul>
+        <li><a href="iindex.html">HOME</a></li>
+        <li><a href="coffee.html">COFFEE</a></li>
+        <li><a href="food.html">FOOD</a></li>
+        <li><a href="explore.html">EXPLORE</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+    </ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+    <p class="eyebrow">YOUR GUIDE TO HARRISONBURG, VA</p>
+    <h1>Find your new<br>favorite place<span>.</span></h1>
+    <p>From cozy coffee shops to local boutiques and weekend activities, The Local List helps you discover the best spots around Harrisonburg.</p>
+    <a href="#explore" class="button">EXPLORE THE LIST ↓</a>
+</div>
+</section>
+
+<section class="intro" id="explore">
+    <p class="eyebrow">GET TO KNOW THE FRIENDLY CITY</p>
+    <h2>A little guide to the places that make Harrisonburg special.</h2>
+</section>
+
+<section class="categories">
+
+<a href="coffee.html" class="card">
+    <img src="cheerscoffee.jpeg" alt="Cozy coffee shop">
+    <div class="card-content">
+        <span>SIP SOMETHING</span>
+        <h3>Coffee & Cafes</h3>
+        <p>Your next study spot, coffee run, or weekend treat.</p>
+    </div>
+</a>
+
+<a href="food.html" class="card">
+    <img src="foodhburg.jpg" alt="Restaurant interior">
+    <div class="card-content">
+        <span>GRAB A BITE</span>
+        <h3>Food & Eats</h3>
+        <p>Local restaurants and places worth trying.</p>
+    </div>
+</a>
+
+<a href="explore.html#shop" class="card">
+    <img src="shophburg.jpg" alt="Local boutique">
+    <div class="card-content">
+        <span>SHOP SMALL</span>
+        <h3>Shop Local</h3>
+        <p>Boutiques, bookstores, gifts, and unique finds.</p>
+    </div>
+</a>
+
+<a href="explore.html#things" class="card">
+    <img src="explorehburg.jpg" alt="Outdoor landscape">
+    <div class="card-content">
+        <span>GET OUT THERE</span>
+        <h3>Things to Do</h3>
+        <p>Outdoor spots, activities, and places to explore.</p>
+    </div>
+</a>
+
+</section>
+
+<section class="featured">
+    <p class="eyebrow">A LITTLE SOMETHING DIFFERENT</p>
+    <h2>Discover something new<span>.</span></h2>
+    <p>From hidden gems to local favorites, there's always somewhere new to explore.</p>
+    <a href="explore.html" class="button">FIND YOUR NEXT SPOT →</a>
+</section>
+
+<footer>
+    <a href="iindex.html" class="footer-logo">THE LOCAL LIST.</a>9
+    <p>© 2026 THE LOCAL LIST</p>
+</footer>
+
+</body>
+</html>
+

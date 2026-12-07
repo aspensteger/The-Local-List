@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food & Eats | The Local List</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#f7f5ef; color:#343d32; font-family:'DM Sans',sans-serif; line-height:1.7; }
+h1,h2,h3 { font-family:'Playfair Display',serif; font-weight:500; }
+a { color:inherit; text-decoration:none; }
+header { background:#f7f5ef; padding:20px 7%; border-bottom:1px solid #e5e2d9; position:sticky; top:0; z-index:10; }
+nav { display:flex; justify-content:space-between; align-items:center; }
+.logo { font-weight:700; letter-spacing:2px; font-size:19px; }
+.logo span,h1 span { color:#9b9e80; }
+nav ul { display:flex; gap:25px; list-style:none; }
+nav a { font-size:12px; }
+nav a:hover { color:#929a7b; }
+.hero { background:linear-gradient(rgba(35,45,35,.5),rgba(35,45,35,.5)),url("foodhburg.jpg") center/cover; color:white; padding:115px 10%; }
+.eyebrow { font-size:11px; letter-spacing:3px; color:#a0a58b; font-weight:700; }
+.hero h1 { font-size:65px; line-height:1.2; margin:15px 0; }
+.hero h1 span { color:#c4c8ad; }
+.hero p { max-width:500px; }
+.intro { text-align:center; max-width:750px; margin:auto; padding:75px 20px 45px; }
+.intro h2 { font-size:38px; margin:12px 0; }
+.intro p { color:#73776b; font-size:14px; }
+.spots { max-width:1150px; margin:auto; padding:30px 5% 100px; display:grid; grid-template-columns:repeat(3,1fr); gap:25px; }
+.card { background:#eeece3; }
+.card img { width:100%; height:250px; object-fit:cover; }
+.info { padding:25px; }
+.info span { font-size:10px; color:#8b927d; letter-spacing:2px; }
+.info h3 { font-size:24px; margin:10px 0; }
+.info p { font-size:13px; color:#73776b; }
+.note { background:#e8e9df; padding:65px 20px; text-align:center; }
+.note h2 { font-size:35px; margin-bottom:10px; }
+.note p { color:#73776b; font-size:14px; }
+footer { background:#343e33; color:white; text-align:center; padding:45px 20px; }
+footer p { color:#d0d2c7; font-size:12px; margin-top:10px; }
+@media(max-width:800px) { .spots { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:600px) { nav { flex-direction:column; gap:15px; } nav ul { gap:12px; flex-wrap:wrap; justify-content:center; } .spots { grid-template-columns:1fr; } .hero h1 { font-size:48px; } }
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="iindex.html" class="logo">THE LOCAL LIST<span>.</span></a>
+<ul>
+<li><a href="iindex.html">HOME</a></li>
+<li><a href="coffee.html">COFFEE</a></li>
+<li><a href="food.html">FOOD</a></li>
+<li><a href="explore.html">EXPLORE</a></li>
+<li><a href="about.html">ABOUT</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<p class="eyebrow">SOMETHING DELICIOUS</p>
+<h1>Food & Eats<span>.</span></h1>
+<p>From pizza nights to casual lunches, Harrisonburg has plenty of local places to grab a bite.</p>
+</section>
+
+<section class="intro">
+<p class="eyebrow">GOOD FOOD, GOOD COMPANY</p>
+<h2>Come hungry. Leave happy.</h2>
+<p>There's something for every craving. Check out these local restaurants and find your next favorite meal.</p>
+</section>
+
+<section class="spots">
+
+<article class="card">
+<img src="bellaluna.jpeg" alt="Wood fired pizza">
+<div class="info">
+<span>PIZZA / ITALIAN</span>
+<h3>Bella Luna Wood-Fired Pizza</h3>
+</div>
+</article>
+
+<article class="card">
+<img src="thelittlegrill.webp" alt="Casual restaurant">
+<div class="info">
+<span>LOCAL FAVORITE</span>
+<h3>The Little Grill</h3>
+</div>
+</article>
+
+<article class="card">
+<img src="rocktownkitchen.jpeg" alt="Restaurant dining">
+<div class="info">
+<span>DINNER / DOWNTOWN</span>
+<h3>Rocktown Kitchen</h3>
+</div>
+</article>
+
+</section>
+
+<section class="note">
+<h2>Good food is always a good idea.</h2>
+<p>Try somewhere new and support local Harrisonburg restaurants.</p>
+</section>
+
+<footer>
+<strong>THE LOCAL LIST.</strong>
+</footer>
+
+</body>
+</html>
